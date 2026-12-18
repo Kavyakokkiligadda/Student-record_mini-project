@@ -1,2 +1,24 @@
 # Student-record_mini-project
-The Student Management System is a C-based project designed to manage student records efficiently. It allows users to add, delete, modify, display, search, and sort student details. It uses file handling to store and retrieve records permanently and provides a simple menu-driven interface for easy record management.
+The Student Record Management System is a menu-driven application developed using the C programming language. It helps manage student information efficiently through various operations such as adding, deleting, modifying, displaying, searching, and sorting student records.
+
+The project uses file handling to store student details permanently, so records can be accessed even after the program is terminated.
+
+Project File Structure
+
+main.c – Main function and menu-driven operations.
+
+stud.h – Header file containing structure definitions and function declarations.
+
+stud_add.c – Adds student records.
+
+stud_del.c – Deletes student records.
+
+stud_disp.c – Displays student records.
+
+stud_mod.c – Modifies student records.
+
+stud_save.c – Saves student records into a file.
+
+stud_sort.c – Sorts student records.
+
+Makefile – Compiles all source files and generates the executable.
